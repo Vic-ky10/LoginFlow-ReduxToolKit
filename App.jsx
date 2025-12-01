@@ -7,8 +7,8 @@ function App() {
 
   return (
     <div>
-      {user ? <Dashboard /> : <LoginForm />}
-      <h1>hi vicky</h1>
+      {user ?  <Dashboard /> :  <LoginForm />}
+     \
     </div>
   );
 }
